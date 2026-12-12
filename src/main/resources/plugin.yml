@@ -1,0 +1,15 @@
+name: CandyDrops
+version: 1.0.0
+main: de.candycraft.lootdrops.CandyDrops
+api-version: '1.21'
+description: Weihnachts-Lootdrops mit Ballon, Countdown, Marker und Join-Animation
+commands:
+  lootdrop:
+    description: Admin-Befehle fuer die Lootdrops
+    usage: /lootdrop <status|test|animation|clear|reset>
+    permission: candydrops.admin
+    aliases: [candydrops]
+permissions:
+  candydrops.admin:
+    description: Darf Lootdrops testen und verwalten
+    default: op

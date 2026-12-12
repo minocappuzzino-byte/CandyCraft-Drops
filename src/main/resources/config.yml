@@ -1,0 +1,31 @@
+# ===== CandyDrops =====
+zeitzone: "Europe/Berlin"
+
+event:
+  datum: "2026-12-12"      # nur an diesem Tag laufen Drops, Countdown und Join-Animation
+  erste-stunde: 13         # erster Drop um 13:00
+  letzte-stunde: 22        # letzter Drop (Finaler LootDrop) um 22:00
+
+join-animation:
+  start: "00:00"           # Join-Animation den ganzen Tag ...
+  ende: "22:00"            # ... aber nur bis 22:00 Uhr
+
+countdown:
+  sekunden: 30             # kleiner Countdown vor jeder vollen Stunde
+
+# Wird ein Drop so lange nicht geoeffnet, verschwindet er samt Strahl und Anzeige
+despawn-nach-minuten: 300
+
+# Resource Pack (Ballon, Kiste, Weihnachtsmann). Datei muss oeffentlich erreichbar sein.
+resourcepack:
+  aktiv: true
+  url: "https://raw.githubusercontent.com/minocappuzzino-byte/CandyCraft-LootDrops/main/CandyCraft-Pack.zip"
+  sha1: "b7bb89e99a1db8605c350bf85a1fde619bc22785"
+  pflicht: true
+
+# Leer lassen = erste/Hauptwelt des Servers
+welt: ""
+radius: 2000               # Radius um den Weltspawn
+mindest-abstand: 400       # Abstand zum vorherigen Drop
+starthoehe: 80             # Ballon startet so viele Bloecke ueber dem Boden
+fallgeschwindigkeit: 4.0   # Bloecke pro Sekunde
